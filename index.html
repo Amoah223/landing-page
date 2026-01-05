@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ningo Prampram Farm Produce</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <h1 class="logo">NP Farms</h1>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Fresh Farm Produce</h2>
+      <p>Directly from Ningo-Prampram farmers to your table</p>
+      <button class="btn">Order Now</button>
+    </div>
+  </section>
+
+  <!-- Two Column Section -->
+  <section class="info">
+    <div class="info-text">
+      <h3>Why Choose Us?</h3>
+      <p>
+        Our produce is organic, affordable, and supports local farmers
+        in the Ningo-Prampram district.
+      </p>
+    </div>
+
+    <div class="info-image">
+      <img src="https://images.unsplash.com/photo-1601004890684-d8cbf643f5f2"
+           alt="Farm produce">
+    </div>
+  </section>
+
+</body>
+</html>
+/* CSS Variables */
+:root {
+  --primary-color: #2e7d32;
+  --secondary-color: #f1f8e9;
+  --text-color: #333;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text-color);
+}
+
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  z-index: 1000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: var(--primary-color);
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1592928302636-2d49d2c8f1a4')
+              center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 70px;
+}
+
+.hero-content {
+  background: rgba(0,0,0,0.5);
+  color: white;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+}
+
+/* Button */
+.btn {
+  margin-top: 15px;
+  padding: 12px 25px;
+  border: none;
+  background: var(--primary-color);
+  color: white;
+  cursor: pointer;
+  font-size: 1rem;
+  border-radius: 5px;
+}
+
+/* Pseudo-classes */
+.btn:hover {
+  background: #1b5e20;
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Two Column Section */
+.info {
+  display: flex;
+  gap: 40px;
+  padding: 80px 40px;
+  background: var(--secondary-color);
+}
+
+.info-image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 700px) {
+  .info {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
